@@ -1,0 +1,4 @@
+{
+  "/page": "app/page.js",
+  "/api/parse-sql/route": "app/api/parse-sql/route.js"
+}
