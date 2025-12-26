@@ -5,8 +5,8 @@ interface DFDResult {
   success: boolean;
   system: string;
   tables: any[];
-  mermaid: { level0: string; level1: string };
-  vbs: { level0: string; level1: string };
+  mermaid: { level0: string; level1: string; level2?: string };
+  vbs: { level0: string; level1: string; level2?: string };
 }
 
 export default function Home() {
